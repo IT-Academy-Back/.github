@@ -180,8 +180,8 @@ Desenvolupar aplicacions web des del disseny de base de dades fins a la maquetac
 9. [Vols més?](https://github.com/IT-Academy-Back/S5-Laravel-API-REST/blob/main/MaterialDocent/Tema9VolsMes.md)
 
 **Entregables**(Cap d'aquestes dues entregues varia donat que es van actualitzar a principis d'any)
-- API Rest
-- Client front-end amb IA Generativa
+- [API Rest](https://github.com/IT-Academy-Back/S5-Laravel-API-REST/blob/main/Entregables/S5.01APIrest.md)
+- [Client front-end amb IA Generativa](https://github.com/IT-Academy-Back/S5-Laravel-API-REST/blob/main/Entregables/S5.02FrontedIA.md)
 
 - [Quiz Final Sprint](https://github.com/IT-Academy-Back/S5-Laravel-API-REST/blob/main/preguntesQuizFinal.md)
     
